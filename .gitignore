@@ -1,0 +1,40 @@
+# Rendered output (images, frame sequences, videos)
+renders/
+*.mp4
+*.mov
+*.mkv
+*.exr
+
+# Large downloads: HDRIs, textures, models, vendored third-party add-ons
+assets/
+
+# Blender autosave / backup files
+*.blend1
+*.blend2
+*.blend@
+quit.blend
+
+# Simulation bakes and caches (fluids, smoke, cloth, particles)
+cache/
+caches/
+bake/
+bakes/
+blendcache_*/
+*.vdb
+*.bphys
+*.abc
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+
+# Claude Code local-only settings
+.claude/settings.local.json
